@@ -27,7 +27,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Run Lint Action (Clippy + rustfmt with auto-fix)
-        uses: wearerequired/lint-action@610b6c1e46d4e80780931689e494d0f6a702aaa5
+        uses: wearerequired/lint-action@3c36fd48694282dd51b111694dc1313328763e67
         with:
           # Turn on global auto-fix + commit
           auto_fix: false
